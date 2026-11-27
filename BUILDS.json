@@ -1,0 +1,12 @@
+[
+  {
+    "nome": "Barco Pirata",
+    "descricao": "Barco rápido com canhões",
+    "imagem": "https://i.imgur.com/exemplo.png"
+  },
+  {
+    "nome": "Avião Gigante",
+    "descricao": "Voa até o fim do mapa",
+    "imagem": "https://i.imgur.com/exemplo2.png"
+  }
+]
